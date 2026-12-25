@@ -100,5 +100,4 @@ Fake-News-Detection-ML-Project/
 ## Conclusion
 This project demonstrates the use of Machine Learning for Fake News Detection. Although XGBoost achieved the highest temporal test accuracy, the Reuters feature analysis highlighted an important generalization concern. The findings show why model evaluation should consider more than accuracy alone.
 
-## Author
-MS Data Science Project
+
